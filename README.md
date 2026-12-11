@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @Fred-pounds
-- 👀 I’m interested in Software Engineering, Coding is a hobby
-- 🌱 I’m currently learning Flutter and Python
+- 👀 I’m interested in building systems that are intelligent, Coding is a hobby
 - 💞️ Interested in AI/ML and Embedded systems.
 - 📫 How to reach me (https://www.linkedin.com/in/fredrick-andoh/)
 
